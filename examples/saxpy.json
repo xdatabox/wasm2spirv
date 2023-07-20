@@ -6,7 +6,7 @@
     "addressing_model": "logical",
     "memory_model": "GLSL450",
     "capabilities": { "dynamic": [] },
-    "extensions": { "dynamic": [] },
+    "extensions": [],
     "functions": {
         "2": {
             "execution_model": "GLCompute",
